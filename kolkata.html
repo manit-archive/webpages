@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kolkata & Darjeeling Trip Itinerary</title>
+    <!-- Load Tailwind CSS --><script src="https://cdn.tailwindcss.com"></script>
+    <!-- Import Inter font --><link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Apply Inter font as the default sans-serif font */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Simple icon definitions */
+        .icon {
+            width: 1.5rem; /* w-6 */
+            height: 1.5rem; /* h-6 */
+            margin-right: 0.75rem; /* mr-3 */
+            flex-shrink: 0;
+            stroke-width: 1.5;
+            color: #3B82F6; /* text-blue-500 for a fresh look */
+        }
+        .header-icon {
+            width: 2rem; /* w-8 */
+            height: 2rem; /* h-8 */
+            margin-right: 0.75rem; /* mr-3 */
+            flex-shrink: 0;
+            stroke-width: 1.5;
+            color: #ffffff; /* white for header icons */
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-blue-50 to-indigo-100 antialiased text-gray-800">
+
+    <!-- Inline SVG definitions for icons --><svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+        <!-- Train Icon --><symbol id="icon-train" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M10.125 2.25h-4.5c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h13.5c.621 0 1.125-.504 1.125-1.125v-17.25c0-.621-.504-1.125-1.125-1.125h-4.5m-6.75 0h6.75c.621 0 1.125.504 1.125 1.125v17.25c0 .621-.504 1.125-1.125 1.125h-6.75c-.621 0-1.125-.504-1.125-1.125V3.375c0-.621.504-1.125 1.125-1.125zM6.75 16.125h.008v.008H6.75v-.008zm.375 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zM16.875 16.125h.008v.008h-.008v-.008zm.375 0a.375.375 0 11-.75 0 .375.375 0 01.75 0z" />
+        </symbol>
+        <!-- Heart Icon (Wedding) --><symbol id="icon-heart" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
+        </symbol>
+        <!-- Building Icon (Accommodation) --><symbol id="icon-building" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 21h19.5m-18-18v18m10.5-18v18m-6-13.5V21M6.75 6.75h.75m-.75 3h.75m-.75 3h.75m3-6h.75m-.75 3h.75m-.75 3h.75M9 21v-3.375c0-.621.504-1.125 1.125-1.125h3.75c.621 0 1.125.504 1.125 1.125V21M3 3h18M3 21h18" />
+        </symbol>
+        <!-- Camera Icon (Sightseeing) --><symbol id="icon-camera" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6.827 6.175A2.31 2.31 0 015.186 7.23c-.38.054-.757.112-1.134.175C2.999 7.58 2.25 8.507 2.25 9.574V18a2.25 2.25 0 002.25 2.25h15A2.25 2.25 0 0021.75 18V9.574c0-1.067-.75-1.994-1.802-2.169a47.865 47.865 0 00-1.134-.175 2.31 2.31 0 01-1.64-1.055l-.822-1.316a2.192 2.192 0 00-1.736-1.039 48.774 48.774 0 00-5.232 0 2.192 2.192 0 00-1.736 1.04l-.821 1.316z" />
+            <path stroke-linecap="round" stroke-linejoin="round" d="M16.5 12.75a4.5 4.5 0 11-9 0 4.5 4.5 0 019 0zM18.75 10.5h.008v.008h-.008V10.5z" />
+        </symbol>
+        <!-- Restaurant Icon --><symbol id="icon-restaurant" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9.879 7.519c1.171-1.025 3.071-1.025 4.242 0 1.172 1.025 1.172 2.687 0 3.712-.203.179-.43.326-.67.442-.745.361-1.45.999-1.45 1.827v.75M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-9 5.25h.008v.008H12v-.008z" />
+        </symbol>
+        <!-- Check-out Icon --><symbol id="icon-checkout" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+        </symbol>
+        <!-- Airplane Icon --><symbol id="icon-flight" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 12L3.269 3.126A59.768 59.768 0 0121.485 12 59.77 59.77 0 013.27 20.875L6 12z" />
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 12h11.63" />
+        </symbol>
+         <!-- Calendar Icon --><symbol id="icon-calendar" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5m-9-6h.008v.008H12v-.008zM12 15h.008v.008H12v-.008zm-2.25 0h.008v.008H9.75v-.008zM9.75 12h.008v.008H9.75v-.008zM7.5 15h.008v.008H7.5v-.008zm7.5 0h.008v.008H15v-.008zm.75-3h.008v.008H15.75v-.008zM12 9h.008v.008H12V9z" />
+        </symbol>
+    </svg>
+
+    <!-- Main Content --><div class="max-w-4xl mx-auto p-4 sm:p-8">
+        
+        <!-- Header --><header class="text-center mb-12">
+            <h1 class="text-4xl sm:text-5xl font-bold text-blue-800 mb-3 drop-shadow-sm">Kolkata & Darjeeling Adventure</h1>
+            <p class="text-xl text-blue-600 mb-5">Your November 2025 Journey</p>
+            <p class="text-base text-gray-600 max-w-2xl mx-auto leading-relaxed">
+                This personalized itinerary guides you through the vibrant city of Kolkata and the serene hills of Darjeeling.
+                Passenger names and confirmation codes have been omitted for privacy and security.
+            </p>
+        </header>
+
+        <!-- Itinerary Timeline --><div class="space-y-10">
+
+            <!-- Day 1: Travel to Kolkata --><div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden">
+                <h2 class="bg-gradient-to-r from-blue-600 to-blue-400 text-white text-2xl font-bold p-6 flex items-center">
+                    <svg class="header-icon"><use href="#icon-calendar"></use></svg>
+                    Thursday, 20-Nov-2025: Travel to Kolkata
+                </h2>
+                <div class="p-6">
+                    <ul class="space-y-5">
+                        <li class="flex items-start">
+                            <svg class="icon"><use href="#icon-train"></use></svg>
+                            <div>
+                                <strong class="font-semibold text-gray-900">4:50 PM:</strong> Depart from <strong class="font-medium text-blue-600">New Delhi (NDLS)</strong> via Train 12302 / HWH RAJDHANI.
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Day 2-3: Arrival & Wedding --><div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden">
+                <h2 class="bg-gradient-to-r from-blue-600 to-blue-400 text-white text-2xl font-bold p-6 flex items-center">
+                    <svg class="header-icon"><use href="#icon-calendar"></use></svg>
+                    Friday, 21-Nov & Saturday, 22-Nov-2025: Arrival in Kolkata & Friend's Marriage
+                </h2>
+                <div class="p-6">
+                    <ul class="space-y-5">
+                        <li class="flex items-start">
+                            <svg class="icon"><use href="#icon-train"></use></svg>
+                            <div>
+                                <strong class="font-semibold text-gray-900">9:55 AM (21st Nov):</strong> Arrive at <strong class="font-medium text-blue-600">HOWRAH JN (HWH)</strong>.
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="icon"><use href="#icon-heart"></use></svg>
+                            <div>
+                                Enjoy your friend's wedding festivities and celebrations.
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Day 4-5: Kolkata Exploration --><div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden">
+                <h2 class="bg-gradient-to-r from-blue-600 to-blue-400 text-white text-2xl font-bold p-6 flex items-center">
+                    <svg class="header-icon"><use href="#icon-calendar"></use></svg>
+                    Sunday, 23-Nov & Monday, 24-Nov-2025: Kolkata Exploration
+                </h2>
+                <div class="p-6">
+                    <!-- Main activities --><ul class="space-y-5 mb-8">
+                        <li class="flex items-start">
+                            <svg class="icon"><use href="#icon-checkout"></use></svg>
+                            <div>
+                                <strong class="font-semibold text-gray-900">10:00 AM (23rd Nov):</strong> Leave from the wedding venue.
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="icon"><use href="#icon-building"></use></svg>
+                            <div>
+                                <strong class="font-semibold text-gray-900">12:00 PM (23rd Nov):</strong> Check into your accommodation.
+                                <div class="text-gray-700 mt-1 pl-2 border-l-2 border-blue-200 ml-4">
+                                    <strong class="font-medium">Address:</strong>
+                                    <p>EC Block, Sector 1 EC 241, Ground Floor, Kolkata, West Bengal 700064</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="icon"><use href="#icon-camera"></use></svg>
+                            <div>
+                                <strong class="font-semibold text-gray-900">Full Day (23rd & 24th Nov):</strong> Continue exploring the vibrant sights and sounds of Kolkata.
+                            </div>
+                        </li>
+                    </ul>
+
+                    <!-- Recommendations --><div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                        <!-- Sightseeing --><div>
+                            <h3 class="flex items-center text-xl font-semibold text-blue-700 mb-4 border-b pb-2 border-blue-100">
+                                <svg class="icon"><use href="#icon-camera"></use></svg>
+                                Sightseeing Highlights (Kolkata)
+                            </h3>
+                            <ul class="space-y-3 text-base text-gray-700">
+                                <li class="p-2 bg-blue-50 rounded-md">
+                                    <strong class="text-gray-900">Central Park (Banabitan):</strong> A large, lush park with a lake for boating.
+                                    <span class="block text-gray-600 text-sm mt-0.5">Distance from stay: ~1.1 km</span>
+                                </li>
+                                <li class="p-2 bg-blue-50 rounded-md">
+                                    <strong class="text-gray-900">Nicco Park:</strong> An amusement park with various rides.
+                                    <span class="block text-gray-600 text-sm mt-0.5">Distance from stay: ~3 km</span>
+                                </li>
+                                <li class="p-2 bg-blue-50 rounded-md">
+                                    <strong class="text-gray-900">City Centre 1:</strong> A prominent mall with shops, a cinema, and food court.
+                                    <span class="block text-gray-600 text-sm mt-0.5">Distance from stay: ~2 km</span>
+                                </li>
+                                <li class="p-2 bg-blue-50 rounded-md">
+                                    <strong class="text-gray-900">Science City:</strong> A science and technology museum with interactive exhibits.
+                                    <span class="block text-gray-600 text-sm mt-0.5">Distance from stay: ~6-9 km</span>
+                                </li>
+                                <li class="p-2 bg-blue-50 rounded-md">
+                                    <strong class="text-gray-900">Eco Park:</strong> A large urban park with themed gardens and boating.
+                                    <span class="block text-gray-600 text-sm mt-0.5">Distance from stay: ~8-10 km</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <!-- Restaurants --><div>
+                            <h3 class="flex items-center text-xl font-semibold text-blue-700 mb-4 border-b pb-2 border-blue-100">
+                                <svg class="icon"><use href="#icon-restaurant"></use></svg>
+                                Restaurant Picks (Kolkata)
+                            </h3>
+                            <ul class="space-y-3 text-base text-gray-700">
+                                <li class="p-2 bg-blue-50 rounded-md">
+                                    <strong class="text-gray-900">6 Ballygunge Place:</strong> Traditional Bengali cuisine.
+                                    <span class="block text-gray-600 text-sm mt-0.5">Distance from stay: ~8-10 km</span>
+                                </li>
+                                <li class="p-2 bg-blue-50 rounded-md">
+                                    <strong class="text-gray-900">Oudh 1590:</strong> Mughlai cuisine.
+                                    <span class="block text-gray-600 text-sm mt-0.5">Distance from stay: ~6-8 km</span>
+                                </li>
+                                <li class="p-2 bg-blue-50 rounded-md">
+                                    <strong class="text-gray-900">Barbeque Nation:</strong> Buffet and live grills.
+                                    <span class="block text-gray-600 text-sm mt-0.5">Distance from stay: ~2-3 km</span>
+                                </li>
+                                <li class="p-2 bg-blue-50 rounded-md">
+                                    <strong class="text-gray-900">Mainland China:</strong> Chinese cuisine.
+                                    <span class="block text-gray-600 text-sm mt-0.5">Distance from stay: ~2-3 km</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Day 6-8: Travel to & Exploration of Darjeeling --><div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden">
+                <h2 class="bg-gradient-to-r from-blue-600 to-blue-400 text-white text-2xl font-bold p-6 flex items-center">
+                    <svg class="header-icon"><use href="#icon-calendar"></use></svg>
+                    Tuesday, 25-Nov to Thursday, 27-Nov-2025: Darjeeling Journey & Exploration
+                </h2>
+                <div class="p-6">
+                    <!-- Main activities --><ul class="space-y-5 mb-8">
+                        <li class="flex items-start">
+                            <svg class="icon"><use href="#icon-checkout"></use></svg>
+                            <div>
+                                <strong class="font-semibold text-gray-900">10:00 AM (25th Nov):</strong> Check-out from your Kolkata accommodation.
+                            </div>
+                        </li>
+                         <li class="flex items-start">
+                            <svg class="icon"><use href="#icon-train"></use></svg>
+                            <div>
+                                <strong class="font-semibold text-gray-900">5:55 AM (25th Nov):</strong> Depart from <strong class="font-medium text-blue-600">HOWRAH JN (HWH)</strong> via Train 22301 / VANDE BHARAT EXP.
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="icon"><use href="#icon-train"></use></svg>
+                            <div>
+                                <strong class="font-semibold text-gray-900">1:25 PM (25th Nov):</strong> Arrive at <strong class="font-medium text-blue-600">NEW JALPAIGURI (NJP)</strong>.
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="icon"><use href="#icon-building"></use></svg>
+                            <div>
+                                <strong class="font-semibold text-gray-900">1:00 PM (25th Nov):</strong> Check into your Darjeeling accommodation.
+                                <div class="text-gray-700 mt-1 pl-2 border-l-2 border-blue-200 ml-4">
+                                    <strong class="font-medium">Address:</strong>
+                                    <p>Doctor Zakir Hussain Road, Darjeeling, West Bengal 734101</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="icon"><use href="#icon-camera"></use></svg>
+                            <div>
+                                <strong class="font-semibold text-gray-900">Full Days (26th & 27th Nov):</strong> Explore the beautiful landscapes and attractions of Darjeeling at your own pace.
+                            </div>
+                        </li>
+                    </ul>
+                    
+                    <!-- Recommendations --><div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                        <!-- Sightseeing --><div>
+                            <h3 class="flex items-center text-xl font-semibold text-blue-700 mb-4 border-b pb-2 border-blue-100">
+                                <svg class="icon"><use href="#icon-camera"></use></svg>
+                                Sightseeing Highlights (Darjeeling)
+                            </h3>
+                            <ul class="space-y-3 text-base text-gray-700">
+                                <li class="p-2 bg-blue-50 rounded-md">
+                                    <strong class="text-gray-900">Darjeeling Himalayan Railway (Toy Train):</strong> A UNESCO World Heritage Site offering scenic rides.
+                                    <span class="block text-gray-600 text-sm mt-0.5">Distance from stay: ~1-2 km</span>
+                                </li>
+                                <li class="p-2 bg-blue-50 rounded-md">
+                                    <strong class="text-gray-900">Batasia Loop:</strong> A spiral railway track with panoramic views of the Himalayas.
+                                    <span class="block text-gray-600 text-sm mt-0.5">Distance from stay: ~4-5 km</span>
+                                </li>
+                                <li class="p-2 bg-blue-50 rounded-md">
+                                    <strong class="text-gray-900">Zoological Park & HMI:</strong> See high-altitude animals and learn about mountaineering.
+                                    <span class="block text-gray-600 text-sm mt-0.5">Distance from stay: ~3 km</span>
+                                </li>
+                                <li class="p-2 bg-blue-50 rounded-md">
+                                    <strong class="text-gray-900">Peace Pagoda:</strong> A Buddhist stupa with beautiful views.
+                                    <span class="block text-gray-600 text-sm mt-0.5">Distance from stay: ~2.5-3 km</span>
+                                </li>
+                                <li class="p-2 bg-blue-50 rounded-md">
+                                    <strong class="text-gray-900">Tiger Hill:</strong> Famous for its sunrise views over Kanchenjunga.
+                                    <span class="block text-gray-600 text-sm mt-0.5">Distance from stay: ~11-12 km</span>
+                                </li>
+                                <li class="p-2 bg-blue-50 rounded-md">
+                                    <strong class="text-gray-900">Rock Garden & Ganga Maya Park:</strong> Terraced gardens and waterfalls.
+                                    <span class="block text-gray-600 text-sm mt-0.5">Distance from stay: ~10-13 km</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <!-- Restaurants --><div>
+                            <h3 class="flex items-center text-xl font-semibold text-blue-700 mb-4 border-b pb-2 border-blue-100">
+                                <svg class="icon"><use href="#icon-restaurant"></use></svg>
+                                Restaurant Picks (Darjeeling)
+                            </h3>
+                            <ul class="space-y-3 text-base text-gray-700">
+                                <li class="p-2 bg-blue-50 rounded-md">
+                                    <strong class="text-gray-900">Glenary's:</strong> Bakery, Continental, Chinese, and Indian food.
+                                    <span class="block text-gray-600 text-sm mt-0.5">Distance from stay: ~1-2 km</span>
+                                </li>
+                                <li class="p-2 bg-blue-50 rounded-md">
+                                    <strong class="text-gray-900">Keventer's:</strong> Famous for breakfast and mountain views.
+                                    <span class="block text-gray-600 text-sm mt-0.5">Distance from stay: ~1-2 km</span>
+                                </li>
+                                <li class="p-2 bg-blue-50 rounded-md">
+                                    <strong class="text-gray-900">Kunga Restaurant:</strong> Authentic Tibetan and Chinese cuisine.
+                                    <span class="block text-gray-600 text-sm mt-0.5">Distance from stay: ~1-2 km</span>
+                                </li>
+                                <li class="p-2 bg-blue-50 rounded-md">
+                                    <strong class="text-gray-900">Dekevas Restaurant:</strong> Tibetan, Chinese, and Korean dishes.
+                                    <span class="block text-gray-600 text-sm mt-0.5">Distance from stay: ~1-2 km</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Day 9: Travel to NJP --><div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden">
+                <h2 class="bg-gradient-to-r from-blue-600 to-blue-400 text-white text-2xl font-bold p-6 flex items-center">
+                    <svg class="header-icon"><use href="#icon-calendar"></use></svg>
+                    Friday, 28-Nov-2025: Travel to New Jalpaiguri
+                </h2>
+                <div class="p-6">
+                    <ul class="space-y-5">
+                        <li class="flex items-start">
+                            <svg class="icon"><use href="#icon-checkout"></use></svg>
+                            <div>
+                                <strong class="font-semibold text-gray-900">11:00 AM:</strong> Check-out from your Darjeeling accommodation.
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="icon"><use href="#icon-train"></use></svg>
+                            <div>
+                                <strong class="font-semibold text-gray-900">9:00 AM:</strong> Depart from <strong class="font-medium text-blue-600">DARJEELING (DJ)</strong> via Train 52540 / DJ NJP PASSENGER.
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="icon"><use href="#icon-train"></use></svg>
+                            <div>
+                                <strong class="font-semibold text-gray-900">4:25 PM:</strong> Arrive at <strong class="font-medium text-blue-600">NEW JALPAIGURI (NJP)</strong>.
+                            </div>
+                        </li>
+                         <li class="flex items-start">
+                            <svg class="icon"><use href="#icon-building"></use></svg>
+                            <div>
+                                Overnight stay at <strong class="font-medium text-blue-600">Barsana Hotel & Resort</strong> near Bagdogra Airport.
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Day 10: Flight Home --><div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 overflow-hidden">
+                <h2 class="bg-gradient-to-r from-blue-600 to-blue-400 text-white text-2xl font-bold p-6 flex items-center">
+                    <svg class="header-icon"><use href="#icon-calendar"></use></svg>
+                    Saturday, 29-Nov-2025: Flight Home
+                </h2>
+                <div class="p-6">
+                    <ul class="space-y-5">
+                        <li class="flex items-start">
+                            <svg class="icon"><use href="#icon-flight"></use></svg>
+                            <div>
+                                <strong class="font-semibold text-gray-900">10:00 AM:</strong> Depart from <strong class="font-medium text-blue-600">Bagdogra (IXB)</strong> via IndiGo Flight 6E-2147.
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="icon"><use href="#icon-flight"></use></svg>
+                            <div>
+                                <strong class="font-semibold text-gray-900">12:15 PM:</strong> Arrive at <strong class="font-medium text-blue-600">New Delhi (Indira Gandhi International Airport, Terminal 2)</strong>.
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+        </div> <!-- end .space-y-10 --><!-- Footer --><footer class="text-center mt-16 mb-6">
+            <p class="text-lg text-gray-600 font-medium">Wishing you an unforgettable journey!</p>
+            <p class="text-sm text-gray-500 mt-2">&copy; 2023 Travel Planner. All rights reserved.</p>
+        </footer>
+
+    </div> <!-- end .max-w-4xl --></body>
+</html>
